@@ -11,7 +11,7 @@ export const images = { hero, worktable, collection, detail, bags, food, labels,
 export const imageOptions = Object.entries(images).map(([name, url]) => ({ name, url }));
 export const address = 'B/12A The Tulips Society, 7B, Road No. E, Kalyani Nagar, Pune, Maharashtra - 411006';
 export const nav = ['Home','About','Services','Products','Portfolio','Process','Gallery','Contact'] as const;
-export const pathFor = (name: string) => name === 'Home' ? '/' : `/${name.toLowerCase()}`;
+export const pathFor = (name: typeof nav[number]) => ({ Home:'/', About:'/about', Services:'/services', Products:'/products', Portfolio:'/portfolio', Process:'/process', Gallery:'/gallery', Contact:'/contact' } as const)[name];
 export type Item = { id: string; title: string; category: string; description: string; image: string; enabled?: boolean; featured?: boolean; material?: string; suitable?: string; options?: string; client?: string; packaging?: string; highlights?: string; author?: string; business?: string };
 export type Enquiry = { id: string; name: string; phone: string; email: string; business: string; service: string; message: string; status: 'New' | 'Contacted' | 'Completed'; date: string };
 export type Content = { heroHeading: string; heroDescription: string; heroImage: string; ctaText: string; about: string; phone: string; email: string; address: string; footer: string };
