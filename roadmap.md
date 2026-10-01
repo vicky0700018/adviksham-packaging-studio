@@ -1,0 +1,3 @@
+- [ ] Public editorial packaging website, content pages, imagery and interactions
+- [ ] Frontend-only admin login, dashboard and management controls
+- [ ] Responsive and interaction verification
