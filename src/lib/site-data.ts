@@ -72,7 +72,7 @@ export const initialData: SiteData = {
     {id:'e5',name:'Sara Khan',phone:'9988776655',email:'sara@example.com',business:'Form & Field',service:'Corporate Brochures',message:'We need a short printed brochure.',status:'Contacted',date:'2026-09-15'},
   ],
 };
-export const industries = [
+export const industries: [string,string,string][] = [
   ['Food & Bakery','Packaging that travels well from counter to customer.',food],['Restaurants','Practical formats for takeaway and delivery.',hero],['Retail','Carry bags and cartons that extend the in-store experience.',bags],['Cosmetics','Thoughtful details for products made to be seen.',boxes],['FMCG','Consistent, useful packs for everyday products.',collection],['E-commerce','Protective packaging for the journey to the doorstep.',hero],['Corporate','Printed materials for everyday business communication.',labels],['Lifestyle Brands','Tactile materials that feel true to the brand.',detail]
 ];
 export const steps = [['Requirement','Understanding the business and packaging need.'],['Concept','Planning the packaging and printing solution.'],['Material','Selecting suitable material and finish.'],['Printing','Professional printing and production.'],['Finishing','Folding, cutting and finishing.'],['Quality Check','Reviewing the final product.'],['Delivery','Preparing the finished order.']];
